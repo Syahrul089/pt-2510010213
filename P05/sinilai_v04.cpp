@@ -122,3 +122,4 @@ cout << "Rata-rata kelas  : " << total_nilai / jumlah_mahasiswa << "\n";
 
     return 0;
 }
+
